@@ -26,7 +26,7 @@ Locations featured:
 -	Torres Strait islands, Queensland  
 -	Yarrabah Aboriginal shire council, Queensland  
 
-Zoom in and out to focus on specific areas, including Masig island in the Torres Strait and Yarrabah. Use the layers control to select timeframes or switch basemaps view (OpenStreetMap or Satellite). The legend explains the color-coded number of flood years for the 30 year periods, ranging from frequent (light blue) to less frequent (magenta). A flood year is any year in which storm tide water levels rise above the land surface, making flooding likely. For example, land under the magenta colour experiance between 0 and 5 flood years over the 30 year period. Click on green circle markers to view detailed historic flood-year plots for each location.  
+Zoom in and out to focus on specific areas, including Masig island in the Torres Strait and Yarrabah. Use the layers control to select timeframes or switch basemaps view (OpenStreetMap or Satellite). The legend explains the color-coded number of flood years for the 30 year periods, ranging from frequent (light blue) to less frequent (magenta). A flood year is any year in which storm tide water levels rise above the land surface, making flooding likely. For example, land under the magenta colour experiance between 0 and 5 flood years over the 30 year period. 
 
 
 
