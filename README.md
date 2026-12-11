@@ -2,7 +2,7 @@
 
 An interactive mapping demonstration for exploring coastal
 inundation and flood exposure across Australia, including
-Western Port, Victoria, and the Torres Strait.
+(Western Port)[https://julianog.github.io/map_flood_years/FloodYearsDemoWesternPortRamsar.html], Victoria, and (Northern Queensland)[https://julianog.github.io/map_flood_years/FloodYearsDemo.html].
 
 The tool combines high-resolution elevation data with
 observed and modelled coastal water levels to visualise
