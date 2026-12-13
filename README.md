@@ -1,5 +1,7 @@
 # Mapping Flood Years
 
+This web visualiser was developed as an engagement tool for NESP Climate Systems Hub Project 5.9. [Communicating coastal floods](https://nesp2climate.com.au/research/communicating-coastal-floods/).
+  
 An interactive mapping demonstration for exploring coastal
 inundation and flood exposure across Australia, including
 (Western Port)[https://julianog.github.io/map_flood_years/FloodYearsDemoWesternPortRamsar.html], Victoria, and (Northern Queensland)[https://julianog.github.io/map_flood_years/FloodYearsDemo.html].

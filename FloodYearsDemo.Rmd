@@ -6,6 +6,9 @@ date:  "`r Sys.Date()`"
 
 ## Sea-level rise and coastal inundation
 
+This web visualiser was developed as an engagement tool for NESP Climate Systems Hub Project 5.9. [Communicating coastal floods](https://nesp2climate.com.au/research/communicating-coastal-floods/).
+  
+
 ### Sea-level rise
 
 Sea-level rise (SLR) is increasing the frequency of tidal "nuisance inundation" or "sunny day flooding" of coastal paths and streets ([Hanslow et al., 2023](https://link.springer.com/article/10.1007/s10113-023-02138-8)). Events that were once considered acute nuisances are now evolving into chronic, recurring issues.  
